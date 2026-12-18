@@ -1,8 +1,51 @@
 {
-  "loom_version": "0.19.741",
-  "loom_commit": "3cede3920c6b567d5400789187a904970d46b0fb",
-  "install_date": "2026-07-29",
-  "installed_files": [],
-  "last_resync": "2026-10-06",
-  "loom_source_remote": "git@github.com:rjwalters/loom.git"
+  "mode": "linked",
+  "link_root": "/opt/2amlogic",
+  "channel": "stable",
+  "layout_version": 1,
+  "min_version": "0.20.146",
+  "links": [
+    ".loom/scripts",
+    ".loom/roles",
+    ".loom/docs",
+    ".loom/runtimes",
+    ".loom/bin",
+    ".loom/hooks",
+    ".claude/commands/loom",
+    ".agents/skills/loom"
+  ],
+  "installed_links": [
+    {
+      "path": ".loom/scripts",
+      "target": "/opt/2amlogic/loom/stable/scripts"
+    },
+    {
+      "path": ".loom/roles",
+      "target": "/opt/2amlogic/loom/stable/roles"
+    },
+    {
+      "path": ".loom/docs",
+      "target": "/opt/2amlogic/loom/stable/docs"
+    },
+    {
+      "path": ".loom/runtimes",
+      "target": "/opt/2amlogic/loom/stable/runtimes"
+    },
+    {
+      "path": ".loom/bin",
+      "target": "/opt/2amlogic/loom/stable/bin"
+    },
+    {
+      "path": ".loom/hooks",
+      "target": "/opt/2amlogic/loom/stable/hooks"
+    },
+    {
+      "path": ".claude/commands/loom",
+      "target": "/opt/2amlogic/loom/stable/commands/loom"
+    },
+    {
+      "path": ".agents/skills/loom",
+      "target": "/opt/2amlogic/loom/stable/skills"
+    }
+  ]
 }
